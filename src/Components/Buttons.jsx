@@ -5,8 +5,10 @@ const Button = ({ label, imgUrl }) => {
     
     <button className='px-7 py-3 bg-orange-700 text-white rounded-full flex justify-center items-center font-bold font-montserrat gap-6 '>
       {label} 
-        <img src={imgUrl} alt="ArrowRight" className='ml-2 rounded-full  bg-white w-10 h-10' 
-       />
+      {imgUrl &&(<img src={imgUrl} alt="ArrowRight" className='ml-2 rounded-full  bg-white w-10 h-10' 
+      />
+      )
+      }
     </button>
 
   )

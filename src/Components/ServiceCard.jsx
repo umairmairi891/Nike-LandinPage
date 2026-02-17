@@ -1,8 +1,13 @@
-import React from 'react'
-
-const ServiceCard = ({imgURL, label, desp}) => {
+import React,{useEffect} from 'react'
+ import AOS from 'aos'
+const ServiceCard = ({ imgURL, label, desp }) => {
+  useEffect(()=>{
+      AOS.init({
+        duration:1200,
+      })
+    },[])
   return (
-        <div className='flex-1 shadow-2xl  sm:w-87 sm:min-w-87 w-full rounded-[20px]  px-10 py-16'>
+    <div className='flex-1 shadow-2xl  sm:w-87 sm:min-w-87 w-full rounded-[20px]  px-10 py-16' data-aos='fade-up' data-aos-duration='1000' >
       <div className='w-11 h-11 flex justify-center items-center bg-orange-700 rounded-full'>
         <img src={imgURL} alt={label} width={24} height={24} />
       </div>

@@ -12,7 +12,7 @@ const Footer = () => {
             height={46}
             className='w-20 h20' />
         </div>
-          <p className='mt-6 text-base leading-7 font-montserrat text-white-400 sm:max-w-sm'>
+          <p className='mt-6 text-base leading-7 font-montserrat text-white sm:max-w-sm'>
             Get shoes ready for the new term at your nearest Nike store. Find
             Your perfect Size In Store. Get Rewards
           </p>

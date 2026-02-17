@@ -1,5 +1,7 @@
 @import "tailwindcss";
 /* * {
+
+
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -50,3 +52,11 @@
     @apply font-montserrat  text-lg leading-7;
   }
 } */
+
+@custom-variant taos (&.taos-init:where(:not(.taos-animate)));
+
+html.js :where([class*="taos:"]:not(.taos-init)) {
+  visibility: hidden;
+}
+
+@source inline('!duration-[0ms] !delay-[0ms]');
